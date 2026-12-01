@@ -13,7 +13,7 @@ use ResponsiveTable\Frontend\Frontend;
 class ResponsiveTablePlugin {
 
 
-    const VERSION = '1.2.6';
+    const VERSION = '1.2.6.1';
 
 	/**
 	 * @var FileManager

@@ -1,0 +1,13 @@
+{
+  "asset": "assets/frontend/js/wprt-sort-script.js",
+  "markup": "<div class=\"wprt-container\"><table><tr><th>Title</th></tr><tr><td>Zulu</td></tr><tr><td>Alpha</td></tr></table></div>",
+  "assertions": "const head = document.querySelector('th'); const values=()=>Array.from(document.querySelectorAll('td')).map(e=>e.textContent).join(',');\n    head.click(); if(!head.matches('.sort-asc.active') || values()!=='Alpha,Zulu') throw Error('ascending');\n    head.click(); if(!head.matches('.sort-desc.active') || values()!=='Zulu,Alpha') throw Error('descending');",
+  "result": {
+    "slug": "wp-responsive-table-sort",
+    "passed": true,
+    "result": "passed",
+    "script_sha256": "8eb570f33ee445be9a073500d1e7ec7ae4cc6d59c743717f6e40bbd376ca8707",
+    "wordpress_jquery_sha256": "cb6f2d32c49d1c2b25e9ffc9aaafa3f83075346c01bcd4ae6eb187392a4292cf",
+    "playwright_browser_revision": 1243
+  }
+}

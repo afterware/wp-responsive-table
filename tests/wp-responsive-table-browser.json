@@ -1,0 +1,13 @@
+{
+  "asset": "assets/frontend/js/wprt-script.js",
+  "markup": "<div class=\"wprt-container\"><table><tr><td>Keep contents</td></tr></table></div><aside><table></table></aside>",
+  "assertions": "if(!document.querySelector('.wprt-container .table-responsive > table.table td')||document.querySelector('aside .table-responsive'))throw Error('responsive wrapping');",
+  "result": {
+    "slug": "wp-responsive-table",
+    "passed": true,
+    "result": "passed",
+    "script_sha256": "6e8060b67a9bc601a234fad07a2ffdf1ba56bab8d4fe01fcdece885bce46f0aa",
+    "wordpress_jquery_sha256": "cb6f2d32c49d1c2b25e9ffc9aaafa3f83075346c01bcd4ae6eb187392a4292cf",
+    "playwright_browser_revision": 1243
+  }
+}

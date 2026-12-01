@@ -1,0 +1,18 @@
+schema_version: 1
+slug: wp-responsive-table
+name: WP Responsive Table — Afterware
+upstream:
+  source: https://wordpress.org/plugins/wp-responsive-table/
+  last_version: "1.2.6"
+  branch: upstream
+main_file: wp-responsive-table.php
+requires:
+  php: "8.3.28"
+  wp: "6.8.3"
+build:
+  include: [SOURCE.md, vendor]
+  exclude: [tests, README.txt]
+  js: none
+tests:
+  php: ["8.3.28", "8.6.0"]
+  wp: ["6.8.3", "7.1.5"]

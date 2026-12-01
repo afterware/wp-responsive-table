@@ -4,10 +4,13 @@ use ResponsiveTable\ResponsiveTablePlugin;
 
 /**
  *
- * Plugin Name:       WP Responsive Table
+ * Plugin Name:       WP Responsive Table — Afterware
+ * Requires PHP: 8.3.28
+ * Requires at least: 6.8.3
+ * Update URI: https://updates.afterware.io/wp-responsive-table
  * Plugin URI:        https://processby.com/responsive-tables-wordpress/
  * Description:       Makes HTML tables horizontally scrollable on a small screen
- * Version:           1.2.6
+ * Version:           1.2.6.1
  * Author:            Processby
  * Author URI:        https://processby.com
  * License:           GPL-2.0+

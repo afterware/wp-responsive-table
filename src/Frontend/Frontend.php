@@ -240,39 +240,39 @@ class Frontend {
         height: 7px;
     }
     .sort-asc.active .sort-icon:after{
-        background: url(<?= $this->fileManager->locateAsset('frontend/img/sort-asc.png') ?>) no-repeat center;
-        background-size: cover;
+        background-color: currentColor;
+        clip-path: polygon(50% 0, 100% 100%, 0 100%);
 
     }
     .sort-desc.active .sort-icon:after{
-        background: url(<?= $this->fileManager->locateAsset('frontend/img/sort-desc.png') ?>) no-repeat center;
-        background-size: cover;
+        background-color: currentColor;
+        clip-path: polygon(0 0, 100% 0, 50% 100%);
 
     }
     .wprt-container .table tr:first-child th.is-sort:hover .sort-icon:after,
     .wprt-container .table tr:first-child td.is-sort:hover .sort-icon:after{
-        background: url(<?= $this->fileManager->locateAsset('frontend/img/sort-asc.png') ?>) no-repeat center;
-        background-size: cover;
+        background-color: currentColor;
+        clip-path: polygon(50% 0, 100% 100%, 0 100%);
     }
     .wprt-container .table tr:first-child th.sort-asc:hover .sort-icon:after,
     .wprt-container .table tr:first-child td.sort-asc:hover .sort-icon:after{
-        background: url(<?= $this->fileManager->locateAsset('frontend/img/sort-asc.png') ?>) no-repeat center;
-        background-size: cover;
+        background-color: currentColor;
+        clip-path: polygon(50% 0, 100% 100%, 0 100%);
     }
     .wprt-container .table tr:first-child th.sort-desc:hover .sort-icon:after,
     .wprt-container .table tr:first-child td.sort-desc:hover .sort-icon:after{
-        background: url(<?= $this->fileManager->locateAsset('frontend/img/sort-desc.png') ?>) no-repeat center;
-        background-size: cover;
+        background-color: currentColor;
+        clip-path: polygon(0 0, 100% 0, 50% 100%);
     }
     .wprt-container .table tr:first-child th.sort-asc:not(.active):hover .sort-icon:after,
     .wprt-container .table tr:first-child td.sort-asc:not(.active):hover .sort-icon:after{
-        background: url(<?= $this->fileManager->locateAsset('frontend/img/sort-desc.png') ?>) no-repeat center;
-        background-size: cover;
+        background-color: currentColor;
+        clip-path: polygon(0 0, 100% 0, 50% 100%);
     }
     .wprt-container .table tr:first-child th.sort-desc:not(.active):hover .sort-icon:after,
     .wprt-container .table tr:first-child td.sort-desc:not(.active):hover .sort-icon:after{
-        background: url(<?= $this->fileManager->locateAsset('frontend/img/sort-asc.png') ?>) no-repeat center;
-        background-size: cover;
+        background-color: currentColor;
+        clip-path: polygon(50% 0, 100% 100%, 0 100%);
     }
 
     <?php endif; ?>
